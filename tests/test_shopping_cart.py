@@ -6,7 +6,7 @@ pricing/totals, discount codes, and edge cases.
 """
 
 import pytest
-from src.shopping_cart import Item, ShoppingCart, DISCOUNT_CODES
+from src.shopping_cart import Item, ShoppingCart
 
 
 # ===========================================================================
